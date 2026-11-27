@@ -1,0 +1,7 @@
+sources:
+  - name: landing
+    database: football
+    schema: landing
+    tables:
+      - name: player_profiles
+      
